@@ -9,12 +9,14 @@ Developers can rate and comment on each other's work. All users have access to a
 This Web-App was deployed with ElasticBeanstalk, S3, CloudFront, Route 53, and VPC, and uses PostgreSQL to store data.
 
 * Key features:
-* create, edit, delete profile
-* add, edit, and remove skills and projects,
+* create, edit, and delete profile
+* add, edit, and remove skills and projects
 * Access message inbox anytime and reply to requests,
 * Add links for all projects such as GitHub, Youtube, Website ect..
 
 
-![dev1](https://user-images.githubusercontent.com/83102811/183739077-dd901883-655d-4005-a277-17a330cdeb0a.png)
 
-![dev2](https://user-images.githubusercontent.com/83102811/183740863-8948fab1-496e-4f5c-bfa9-1411a39eaf58.png)
+![dev3](https://user-images.githubusercontent.com/83102811/212494450-9663958e-c436-4b99-8ec7-39848224e707.png)
+![dev4](https://user-images.githubusercontent.com/83102811/212494453-9a78d114-9bc6-439f-8e5e-a2b9661359b2.png)
+![dev1](https://user-images.githubusercontent.com/83102811/212494462-44e0aef7-4482-4678-af61-8a86626f860d.png)
+![dev2](https://user-images.githubusercontent.com/83102811/212494464-74b410a0-c2b4-4f45-bcda-8689c587f74d.png)
